@@ -1,17 +1,36 @@
 # Awesome GitHub Profile README Template Collection
 
-[![GitHub stars](https://img.shields.io/github/stars/themlphdstudent/awesome-github-profile-readme-templates.svg)](https://github.com/durgeshsamariya/awesome-github-profile-readme-templates/stargazers)
-[![GitHub forks](https://img.shields.io/github/forks/themlphdstudent/awesome-github-profile-readme-templates.svg?color=blue)](https://github.com/durgeshsamariya/awesome-github-profile-readme-templates/network)
-[![GitHub contributors](https://img.shields.io/github/contributors/themlphdstudent/awesome-github-profile-readme-templates.svg?color=blue)](https://github.com/durgeshsamariya/awesome-github-profile-readme-templates/network)
+[![GitHub stars](https://img.shields.io/github/stars/durgeshsamariya/awesome-github-profile-readme-templates.svg)](https://github.com/durgeshsamariya/awesome-github-profile-readme-templates/stargazers)
+[![GitHub forks](https://img.shields.io/github/forks/durgeshsamariya/awesome-github-profile-readme-templates.svg?color=blue)](https://github.com/durgeshsamariya/awesome-github-profile-readme-templates/network)
+[![GitHub contributors](https://img.shields.io/github/contributors/durgeshsamariya/awesome-github-profile-readme-templates.svg?color=blue)](https://github.com/durgeshsamariya/awesome-github-profile-readme-templates/graphs/contributors)
+[![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](https://github.com/durgeshsamariya/awesome-github-profile-readme-templates/blob/master/CONTRIBUTING.md)
 
+A community-curated collection of GitHub profile README templates and examples, shared by developers from all around the world. Browse them for inspiration, learn new tricks (stats cards, badges, GIFs, dynamic content), and build a profile README that truly represents you.
 
-A collection of GitHub profile README's examples.
+## 📖 What is a profile README?
 
-[Contributions](https://github.com/durgeshsamariya/awesome-github-profile-readme-templates/blob/master/CONTRIBUTING.md) are welcome. Read the [guidelines](https://github.com/durgeshsamariya/awesome-github-profile-readme-templates/blob/master/CONTRIBUTING.md) how to contribute.
-Feel free to add your or some one else's GitHub profile README file.
+A GitHub profile README is a special repository whose `README.md` appears at the top of your GitHub profile page. Create a repository with the **same name as your GitHub username**, add a `README.md` to it, and GitHub will display it on your profile. See the [official GitHub documentation](https://docs.github.com/en/account-and-profile/setting-up-and-managing-your-github-profile/customizing-your-profile/managing-your-profile-readme) for details.
 
-Don't forget to hit the :star:, If you like this repo.
+## 🚀 How to use this collection
 
+1. Use the alphabetical index below to jump to a section, or just scroll and explore.
+2. Click a username to visit the author's GitHub profile, or expand **Preview** to see their README source right here.
+3. Found one you like? Open the author's `.md` file in this repository, copy the parts you want, and adapt them with your own name, links, and stats.
+4. Please keep credit to the original author when you reuse large parts of someone's template.
+
+## 🤝 Contributing
+
+Contributions of every size are welcome — this collection only exists thanks to people sharing their work!
+
+- **Add your own README**: share your profile README so others can learn from it.
+- **Improve an existing entry**: fix broken links, images, or formatting.
+- **Suggest ideas**: [open an issue](https://github.com/durgeshsamariya/awesome-github-profile-readme-templates/issues) to discuss improvements or ask questions.
+
+Read the [contributing guidelines](CONTRIBUTING.md) for a step-by-step guide to submitting your template.
+
+If you find this repo helpful, please give it a :star: so more people can discover it.
+
+## 📚 Templates by username
 
 **Jump to:** [A](#a) | [B](#b) | [C](#c) | [D](#d) | [E](#e) | [F](#f) | [G](#g) | [H](#h) | [I](#i) | [J](#j) | [K](#k) | [L](#l) | [M](#m) | [N](#n) | [O](#o) | [P](#p) | [R](#r) | [S](#s) | [T](#t) | [U](#u) | [V](#v) | [W](#w) | [Y](#y) | [Z](#z) | [0](#0) | [1](#1) | [2](#2) | [3](#3) | [4](#4) | [5](#5) | [6](#6) | [7](#7) | [8](#8) | [9](#9)
 
@@ -2761,9 +2780,12 @@ Don't forget to hit the :star:, If you like this repo.
 
 ## 9
 
-## Credits
-All credits goes to the original authors of the GitHub profile. I don't own any content.
+## 🙌 Credits
+All credit goes to the original authors of each GitHub profile README. This repository does not own any of the featured content — it simply collects it in one place, with attribution, so everyone can learn from it.
 
-## Reference
-Some implementations are from [coderjojo](https://github.com/coderjojo)
+## 📝 Reference
+Some implementations are from [coderjojo](https://github.com/coderjojo).
+
+## 💬 Questions or feedback?
+Have an idea to make this collection better, or spotted something broken? [Open an issue](https://github.com/durgeshsamariya/awesome-github-profile-readme-templates/issues) — discussion and feedback are always welcome. And if you'd like to share your own profile README, check out the [contributing guidelines](CONTRIBUTING.md) and send a pull request!
 
